@@ -1,0 +1,1 @@
+Here is a laboratory to improve the Quicksort algorithm written in C language on Linux.
